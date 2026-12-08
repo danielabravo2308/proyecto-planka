@@ -1,1 +1,0 @@
-2026-11-14 07:28:20,254 | INFO | fixture | Setup iniciado para creación de proyectos
