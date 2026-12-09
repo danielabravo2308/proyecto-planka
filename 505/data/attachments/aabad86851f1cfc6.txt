@@ -1,0 +1,9 @@
+DEBUG    urllib3.connectionpool:connectionpool.py:241 Starting new HTTP connection (1): localhost:3000
+DEBUG    urllib3.connectionpool:connectionpool.py:544 http://localhost:3000 "GET /api/boards/ HTTP/1.1" 200 800
+INFO     root:logger_helper.py:13 IP ADDRESS OR DOMAIN: localhost:3000
+DEBUG    root:logger_helper.py:14 REQUEST URL: http://localhost:3000/api/boards/
+INFO     root:logger_helper.py:15 STATUS CODE: 200
+DEBUG    root:logger_helper.py:22 REQUEST HEADERS:
+{
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImZiZGZhMDdjLWVhNzMtNGVkNC1hYjI1LTBjZjU3NTk0YWYyMiJ9.eyJpYXQiOjE3OTY4MTkxNjEsImV4cCI6MTgyODM1NTE2MSwic3ViIjoiMTkyNjI1NTM4NDA0MTg4MjYyNSJ9.5xf4MA1HQAFUMcWQ1MJ1uWZx_LgvAQlzS9wvRnV953M"
+}
