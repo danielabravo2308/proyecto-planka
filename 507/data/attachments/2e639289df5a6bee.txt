@@ -1,0 +1,5 @@
+2026-12-11 16:09:33,924 | INFO | card_fixture | Iniciando teardown: Eliminación de cards...
+2026-12-11 16:09:33,952 | INFO | card_fixture | Card eliminada correctamente: 1927817660075082810
+2026-12-11 16:09:33,978 | INFO | card_fixture | Card eliminada correctamente: 1927817660469347388
+2026-12-11 16:09:34,006 | INFO | card_fixture | Card eliminada correctamente: 1927817660670673982
+2026-12-11 16:09:34,043 | INFO | card_fixture | Card eliminada correctamente: 1927817660872000576
