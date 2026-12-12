@@ -1,0 +1,3 @@
+2026-12-12 15:26:23,152 | INFO | project_fixture | Setup iniciado para creación de proyectos
+2026-12-12 15:26:23,165 | INFO | project_fixture | Iniciando teardown: Eliminación de proyectos...
+2026-12-12 15:26:23,191 | INFO | project_fixture | Proyecto eliminado correctamente: 1928520705268253799
