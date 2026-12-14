@@ -1,0 +1,9 @@
+DEBUG    urllib3.connectionpool:connectionpool.py:241 Starting new HTTP connection (1): localhost:3000
+DEBUG    urllib3.connectionpool:connectionpool.py:544 http://localhost:3000 "DELETE /api/cards/BDFGFNHsfdfdgdgfvdv HTTP/1.1" 400 368
+INFO     root:logger_helper.py:13 IP ADDRESS OR DOMAIN: localhost:3000
+DEBUG    root:logger_helper.py:14 REQUEST URL: http://localhost:3000/api/cards/BDFGFNHsfdfdgdgfvdv
+INFO     root:logger_helper.py:15 STATUS CODE: 400
+DEBUG    root:logger_helper.py:22 REQUEST HEADERS:
+{
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjAxYmU2OTg0LTcyOGItNDNiOS05Nzk2LTkzOGE1MzNiNTAzZCJ9.eyJpYXQiOjE3OTcyNjE3MTMsImV4cCI6MTgyODc5NzcxMywic3ViIjoiMTkyOTk2Nzc4MTM3ODI2MjAxNyJ9.kpa9-WycNY4I-xMfTW3za9wDxmy3o25GzNqWv1-PWQE"
+}

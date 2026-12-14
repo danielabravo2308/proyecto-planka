@@ -1,0 +1,3 @@
+2026-12-14 15:21:53,876 | INFO | board_fixture | Setup iniciado para creación de tableros
+2026-12-14 15:21:53,895 | INFO | board_fixture | Iniciando teardown: Eliminación de tableros...
+2026-12-14 15:21:53,918 | INFO | board_fixture | Tablero eliminado correctamente: 1929967997913400349
