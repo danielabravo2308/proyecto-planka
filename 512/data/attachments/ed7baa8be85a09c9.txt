@@ -1,0 +1,14 @@
+DEBUG    urllib3.connectionpool:connectionpool.py:241 Starting new HTTP connection (1): localhost:3000
+DEBUG    urllib3.connectionpool:connectionpool.py:544 http://localhost:3000 "POST /api/projects/1931320541541565455/boards HTTP/1.1" 400 262
+INFO     root:logger_helper.py:13 IP ADDRESS OR DOMAIN: localhost:3000
+DEBUG    root:logger_helper.py:14 REQUEST URL: http://localhost:3000/api/projects/1931320541541565455/boards
+INFO     root:logger_helper.py:15 STATUS CODE: 400
+DEBUG    root:logger_helper.py:22 REQUEST HEADERS:
+{
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImQ1ZGNjZmM1LWM2ZTAtNGE2My1iMzMxLThhNmI1NmZhMjliZiJ9.eyJpYXQiOjE3OTc0MjI5NDksImV4cCI6MTgyODk1ODk0OSwic3ViIjoiMTkzMTMyMDMyMTQ0MTI2ODczNyJ9.31SwPZgN1VB7gYYYRizAeAlq_8NNWeLaESrC57Mg9g8"
+}
+DEBUG    root:logger_helper.py:26 PAYLOAD REQUEST:
+{
+    "position": "dos",
+    "name": "Proyecto Oficial"
+}
