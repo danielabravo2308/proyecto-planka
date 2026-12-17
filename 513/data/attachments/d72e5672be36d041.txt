@@ -1,0 +1,1 @@
+2026-12-17 06:56:55,369 | INFO | fixture | Setup iniciado para creación de proyectos
