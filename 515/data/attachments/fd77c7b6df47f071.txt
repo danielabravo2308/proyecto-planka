@@ -1,0 +1,2 @@
+2026-12-19 05:58:59,502 | INFO | list_fixture | Setup iniciado para creación de listas
+2026-12-19 05:58:59,508 | INFO | list_fixture | No hay listas creadas para eliminar.

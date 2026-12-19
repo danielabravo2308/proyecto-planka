@@ -1,0 +1,17 @@
+INFO     list_fixture:conftest.py:13 Setup iniciado para creación de listas
+DEBUG    urllib3.connectionpool:connectionpool.py:241 Starting new HTTP connection (1): localhost:3000
+DEBUG    urllib3.connectionpool:connectionpool.py:544 http://localhost:3000 "POST /api/boards/1933308555704665174/lists HTTP/1.1" 400 284
+INFO     root:logger_helper.py:13 IP ADDRESS OR DOMAIN: localhost:3000
+DEBUG    root:logger_helper.py:14 REQUEST URL: http://localhost:3000/api/boards/1933308555704665174/lists
+INFO     root:logger_helper.py:15 STATUS CODE: 400
+DEBUG    root:logger_helper.py:22 REQUEST HEADERS:
+{
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Ijk1MDM4ODE1LWMyZTAtNGU1YS04MGU4LTZjNjViYzkwZjUxZCJ9.eyJpYXQiOjE3OTc2NTk5MzcsImV4cCI6MTgyOTE5NTkzNywic3ViIjoiMTkzMzMwODMzMzM4MTM4NzI2NSJ9.BIyRG0rLhkdn7C8L6s1EoKBtqAz-9QMAjRoRr0sx1I8"
+}
+DEBUG    root:logger_helper.py:26 PAYLOAD REQUEST:
+{
+    "type": "asd",
+    "position": 6553,
+    "name": "En progreso"
+}
+INFO     list_fixture:conftest.py:31 No hay listas creadas para eliminar.
