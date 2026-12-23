@@ -1,0 +1,2 @@
+2026-12-23 06:57:40,986 | INFO | board_fixture | Setup iniciado para creación de tableros
+2026-12-23 06:57:40,991 | INFO | board_fixture | No hay tableros creados para eliminar.
