@@ -1,0 +1,15 @@
+DEBUG    urllib3.connectionpool:connectionpool.py:241 Starting new HTTP connection (1): localhost:3000
+DEBUG    urllib3.connectionpool:connectionpool.py:544 http://localhost:3000 "POST /api/lists/1936967366990627897/cards HTTP/1.1" 400 262
+INFO     root:logger_helper.py:13 IP ADDRESS OR DOMAIN: localhost:3000
+DEBUG    root:logger_helper.py:14 REQUEST URL: http://localhost:3000/api/lists/1936967366990627897/cards
+INFO     root:logger_helper.py:15 STATUS CODE: 400
+DEBUG    root:logger_helper.py:22 REQUEST HEADERS:
+{
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjM4NWUwZDlhLTNlZWYtNGIxMi04Zjg3LTBjNmQzNjE1OGY2MiJ9.eyJpYXQiOjE3OTgwOTYxMDIsImV4cCI6MTgyOTYzMjEwMiwic3ViIjoiMTkzNjk2NzE1MTE2MDEzMjYwOSJ9.DMP1It7t07hb4lw6CU7uHkGWc9vaPxbnFqLTsot1USI"
+}
+DEBUG    root:logger_helper.py:26 PAYLOAD REQUEST:
+{
+    "type": "",
+    "position": 65536,
+    "name": "Tercera Tarjeta"
+}
