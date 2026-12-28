@@ -1,0 +1,4 @@
+2026-12-28 07:50:22,812 | INFO | fixture | Setup iniciado para creación de proyectos
+2026-12-28 07:50:22,813 | INFO | board_fixture | Setup iniciado para creación de tableros
+2026-12-28 07:50:22,834 | INFO | board_fixture | Iniciando teardown: Eliminación de tableros...
+2026-12-28 07:50:22,862 | INFO | board_fixture | Tablero eliminado correctamente: 1939887601850778641

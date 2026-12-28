@@ -1,0 +1,4 @@
+2026-12-28 07:50:24,048 | INFO | fixture | Setup iniciado para creación de proyectos
+2026-12-28 07:50:24,067 | INFO | list_fixture | Setup iniciado para creación de listas
+2026-12-28 07:50:24,082 | INFO | list_fixture | Iniciando teardown: Eliminación de listas...
+2026-12-28 07:50:24,097 | INFO | list_fixture | Lista eliminada correctamente: 1939887612361704538
