@@ -1,0 +1,15 @@
+DEBUG    urllib3.connectionpool:connectionpool.py:241 Starting new HTTP connection (1): localhost:3000
+DEBUG    urllib3.connectionpool:connectionpool.py:544 http://localhost:3000 "POST /api/boards/1942060084808909910/lists HTTP/1.1" 400 263
+INFO     root:logger_helper.py:13 IP ADDRESS OR DOMAIN: localhost:3000
+DEBUG    root:logger_helper.py:14 REQUEST URL: http://localhost:3000/api/boards/1942060084808909910/lists
+INFO     root:logger_helper.py:15 STATUS CODE: 400
+DEBUG    root:logger_helper.py:22 REQUEST HEADERS:
+{
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjQwM2RjODRlLWVmOTYtNDJlZC1iODkxLTM4YzU1MWYxNWZkMyJ9.eyJpYXQiOjE3OTg3MDMyMDEsImV4cCI6MTgzMDIzOTIwMSwic3ViIjoiMTk0MjA1OTg2MDY5MDQ2OTg4OSJ9.0BBaVmTubdUPe0xz1SQVSR4rD0UgugxZaVBLNlEYnF4"
+}
+DEBUG    root:logger_helper.py:26 PAYLOAD REQUEST:
+{
+    "type": "active",
+    "position": "6593",
+    "name": ""
+}
