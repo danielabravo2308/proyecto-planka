@@ -1,0 +1,2 @@
+2027-01-01 07:56:54,178 | INFO | card_fixture | Setup iniciado para creación de cards
+2027-01-01 07:56:54,191 | INFO | fixture | Setup iniciado para creación de proyectos

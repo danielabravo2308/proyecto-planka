@@ -1,0 +1,1 @@
+2027-01-01 07:56:53,880 | INFO | fixture | Setup iniciado para creación de proyectos
