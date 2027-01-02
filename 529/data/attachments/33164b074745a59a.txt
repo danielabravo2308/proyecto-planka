@@ -1,0 +1,5 @@
+2027-01-02 07:35:29,335 | INFO | card_fixture | Iniciando teardown: Eliminación de cards...
+2027-01-02 07:35:29,357 | INFO | card_fixture | Card eliminada correctamente: 1943503983523923002
+2027-01-02 07:35:29,377 | INFO | card_fixture | Card eliminada correctamente: 1943503983834301500
+2027-01-02 07:35:29,402 | INFO | card_fixture | Card eliminada correctamente: 1943503983993685054
+2027-01-02 07:35:29,430 | INFO | card_fixture | Card eliminada correctamente: 1943503984153068608
